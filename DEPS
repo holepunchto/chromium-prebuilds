@@ -1,7 +1,7 @@
 gclient_gn_args_from = "src"
 
 vars = {
-  "chromium_version": "159.0.8154.28",
+  "chromium_version": "159.0.8154.112",
   "chromium_git": "https://chromium.googlesource.com",
 }
 
