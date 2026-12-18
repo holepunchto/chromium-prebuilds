@@ -56,6 +56,10 @@ v8_enable_sandbox = false
 # (CVE-2026-21717).
 v8_enable_seeded_array_index_hash = true
 
+# Derive the hash secrets from the random hash seed instead of using the
+# hard-coded default, which would make the seeded hashes predictable.
+v8_use_default_hasher_secret = false
+
 # Enable WebAssembly, including on platforms that default to lite mode, such as
 # iOS, where it is executed by the DrumBrake interpreter.
 v8_enable_webassembly = true
