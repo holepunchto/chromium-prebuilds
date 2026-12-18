@@ -60,6 +60,11 @@ v8_enable_seeded_array_index_hash = true
 # hard-coded default, which would make the seeded hashes predictable.
 v8_use_default_hasher_secret = false
 
+# Disable static roots. The seeded hash grows the hash seed in the read-only
+# heap, which moves the roots away from the addresses V8 pregenerates for its
+# default configuration.
+v8_enable_static_roots = false
+
 # Enable WebAssembly, including on platforms that default to lite mode, such as
 # iOS, where it is executed by the DrumBrake interpreter.
 v8_enable_webassembly = true
