@@ -51,6 +51,11 @@ v8_expose_public_symbols = true
 # Disable the memory sandbox.
 v8_enable_sandbox = false
 
+# Seed the hash of integer-like strings, such as "123". Without it, their hash
+# is their numeric value, which makes string table collisions predictable
+# (CVE-2026-21717).
+v8_enable_seeded_array_index_hash = true
+
 # Enable WebAssembly, including on platforms that default to lite mode, such as
 # iOS, where it is executed by the DrumBrake interpreter.
 v8_enable_webassembly = true
